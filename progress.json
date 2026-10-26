@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:19.208Z",
+  "generated_at": "2026-12-24T12:05:22.186Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -122,6 +122,56 @@
       "last_pushed_at": "2026-10-11T11:28:00.947Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-10-26T18:05:30.998Z",
+      "last_pushed_at": "2026-10-26T18:05:30.998Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-10-26T18:10:45.237Z",
+      "last_pushed_at": "2026-10-26T18:10:45.237Z",
+      "language": "python",
+      "lines": 12
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-10-26T18:16:46.455Z",
+      "last_pushed_at": "2026-10-26T18:16:46.455Z"
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-10-26T18:19:44.293Z",
+      "last_pushed_at": "2026-10-26T18:19:44.293Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
