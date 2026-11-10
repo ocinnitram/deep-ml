@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:26.991Z",
+  "generated_at": "2026-12-24T12:05:29.141Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -196,6 +196,71 @@
       "last_pushed_at": "2026-11-09T14:52:07.029Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-11-10T09:39:44.367Z",
+      "last_pushed_at": "2026-11-10T09:39:44.367Z",
+      "language": "python",
+      "lines": 21
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-11-10T09:45:02.134Z",
+      "last_pushed_at": "2026-11-10T09:45:02.134Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:find-the-edges": {
+      "kind": "intuition",
+      "id": "find-the-edges",
+      "title": "Find the edges",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/find-the-edges",
+      "path": "intuition/find-the-edges-find-the-edges",
+      "first_solved_at": "2026-11-10T12:34:03.871Z",
+      "last_pushed_at": "2026-11-10T12:34:03.871Z",
+      "language": "python",
+      "lines": 21
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-11-10T18:16:37.689Z",
+      "last_pushed_at": "2026-11-10T18:16:37.689Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-11-10T20:37:04.230Z",
+      "last_pushed_at": "2026-11-10T20:37:04.230Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }

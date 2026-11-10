@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 9 problems · 0 labs · 6 math · 1 intuition
+**21** solved · 9 problems · 0 labs · 6 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,6 +38,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-11-09 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-10 | [solution](intuition/fair-share-fair-share) |
+| [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-11-10 | [solution](intuition/find-the-edges-find-the-edges) |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-10 | [solution](intuition/match-score-match-score) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-10 | [solution](intuition/the-billionaire-the-billionaire) |
 
 ---
 
