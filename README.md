@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 9 problems · 0 labs · 6 math · 6 intuition
+**29** solved · 9 problems · 0 labs · 6 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,11 +38,19 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-11-09 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-11-11 | [solution](intuition/average-growth-average-growth) |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-11-11 | [solution](intuition/running-average-average-on-the-go) |
+| [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-11 | [solution](intuition/average-speed-average-speed) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-10 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-11-10 | [solution](intuition/find-the-edges-find-the-edges) |
+| [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-11 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-11-11 | [solution](intuition/how-spread-out-how-spread-out) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-11-11 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-10 | [solution](intuition/match-score-match-score) |
+| [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-11-11 | [solution](intuition/odd-one-out-odd-one-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-10 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-11-11 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 

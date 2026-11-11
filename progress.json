@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:29.141Z",
+  "generated_at": "2026-12-24T12:05:31.604Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -261,6 +261,110 @@
       "last_pushed_at": "2026-11-10T20:37:04.230Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-11-11T08:00:28.324Z",
+      "last_pushed_at": "2026-11-11T08:00:28.324Z",
+      "language": "python",
+      "lines": 13
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2026-11-11T08:17:00.369Z",
+      "last_pushed_at": "2026-11-11T08:17:00.369Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:average-speed": {
+      "kind": "intuition",
+      "id": "average-speed",
+      "title": "Average speed",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-speed",
+      "path": "intuition/average-speed-average-speed",
+      "first_solved_at": "2026-11-11T08:23:22.126Z",
+      "last_pushed_at": "2026-11-11T08:23:22.126Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:running-average": {
+      "kind": "intuition",
+      "id": "running-average",
+      "title": "Average on the go",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/running-average",
+      "path": "intuition/running-average-average-on-the-go",
+      "first_solved_at": "2026-11-11T08:43:21.557Z",
+      "last_pushed_at": "2026-11-11T08:43:21.557Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:how-spread-out": {
+      "kind": "intuition",
+      "id": "how-spread-out",
+      "title": "How spread out?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-spread-out",
+      "path": "intuition/how-spread-out-how-spread-out",
+      "first_solved_at": "2026-11-11T08:46:09.811Z",
+      "last_pushed_at": "2026-11-11T08:46:09.811Z",
+      "language": "python",
+      "lines": 6
+    },
+    "intuition:who-did-better": {
+      "kind": "intuition",
+      "id": "who-did-better",
+      "title": "Who did better?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/who-did-better",
+      "path": "intuition/who-did-better-who-did-better",
+      "first_solved_at": "2026-11-11T08:48:46.454Z",
+      "last_pushed_at": "2026-11-11T08:48:46.454Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:how-sure": {
+      "kind": "intuition",
+      "id": "how-sure",
+      "title": "How sure is the average?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-sure",
+      "path": "intuition/how-sure-how-sure-is-the-average",
+      "first_solved_at": "2026-11-11T11:51:37.449Z",
+      "last_pushed_at": "2026-11-11T11:51:37.449Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:odd-one-out": {
+      "kind": "intuition",
+      "id": "odd-one-out",
+      "title": "Odd one out",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/odd-one-out",
+      "path": "intuition/odd-one-out-odd-one-out",
+      "first_solved_at": "2026-11-11T12:04:14.381Z",
+      "last_pushed_at": "2026-11-11T12:04:14.381Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
