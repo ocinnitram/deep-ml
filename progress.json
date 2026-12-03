@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:31.604Z",
+  "generated_at": "2026-12-24T12:05:33.985Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -365,6 +365,45 @@
       "last_pushed_at": "2026-11-11T12:04:14.381Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:two-thermometers": {
+      "kind": "intuition",
+      "id": "two-thermometers",
+      "title": "Two thermometers",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/two-thermometers",
+      "path": "intuition/two-thermometers-two-thermometers",
+      "first_solved_at": "2026-12-03T14:16:08.164Z",
+      "last_pushed_at": "2026-12-03T14:16:08.164Z",
+      "language": "python",
+      "lines": 16
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-03T14:42:04.549Z",
+      "last_pushed_at": "2026-12-03T14:42:04.549Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-03T14:54:56.905Z",
+      "last_pushed_at": "2026-12-03T14:54:56.905Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }

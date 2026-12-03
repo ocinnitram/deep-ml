@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 9 problems · 0 labs · 6 math · 14 intuition
+**32** solved · 9 problems · 0 labs · 6 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-11-11 | [solution](intuition/average-growth-average-growth) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-11-11 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-11 | [solution](intuition/average-speed-average-speed) |
+| [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-10 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-11-10 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-11 | [solution](intuition/grade-calculator-grade-calculator) |
@@ -49,7 +50,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-10 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-11-11 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-10 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-03 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-11-11 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
