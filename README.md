@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 9 problems · 0 labs · 6 math · 19 intuition
+**41** solved · 10 problems · 0 labs · 6 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-10-11 | [solution](problems/0083-dot-product-calculator) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-10-26 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-10-11 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
+| [Tensor Puzzle: Outer Product via Broadcasting](https://www.deep-ml.com/problems/1270) | easy | 2026-12-11 | [solution](problems/1270-tensor-puzzle-outer-product-via-broadcasting) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-11 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-10-11 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-10-11 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
@@ -41,10 +42,13 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-11-11 | [solution](intuition/average-growth-average-growth) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-11-11 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-11-11 | [solution](intuition/average-speed-average-speed) |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-11 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
+| [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-11 | [solution](intuition/move-together-do-they-move-together) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-11-10 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-11-10 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-11-11 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-11 | [solution](intuition/how-many-typos-how-many-typos) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-11-11 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-11-11 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
@@ -52,9 +56,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-10 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-11-11 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-11 | [solution](intuition/shared-interests-shared-interests) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-10 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-10 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-03 | [solution](intuition/two-thermometers-two-thermometers) |
+| [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-11 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
+| [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-11 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-11-11 | [solution](intuition/who-did-better-who-did-better) |
 
 ---

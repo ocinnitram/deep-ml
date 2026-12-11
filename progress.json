@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:36.198Z",
+  "generated_at": "2026-12-24T12:05:38.386Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -430,6 +430,97 @@
       "last_pushed_at": "2026-12-10T17:02:42.697Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-12-11T12:02:10.518Z",
+      "last_pushed_at": "2026-12-11T12:02:10.518Z",
+      "language": "python",
+      "lines": 15
+    },
+    "intuition:nearest-neighbour": {
+      "kind": "intuition",
+      "id": "nearest-neighbour",
+      "title": "Which fruit is it?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/nearest-neighbour",
+      "path": "intuition/nearest-neighbour-which-fruit-is-it",
+      "first_solved_at": "2026-12-11T12:25:27.576Z",
+      "last_pushed_at": "2026-12-11T12:25:27.576Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-11T12:46:28.484Z",
+      "last_pushed_at": "2026-12-11T12:46:28.484Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:how-many-typos": {
+      "kind": "intuition",
+      "id": "how-many-typos",
+      "title": "How many typos?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/how-many-typos",
+      "path": "intuition/how-many-typos-how-many-typos",
+      "first_solved_at": "2026-12-11T12:59:54.969Z",
+      "last_pushed_at": "2026-12-11T12:59:54.969Z",
+      "language": "python",
+      "lines": 22
+    },
+    "intuition:colors-into-numbers": {
+      "kind": "intuition",
+      "id": "colors-into-numbers",
+      "title": "Colors into numbers",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/colors-into-numbers",
+      "path": "intuition/colors-into-numbers-colors-into-numbers",
+      "first_solved_at": "2026-12-11T13:20:02.654Z",
+      "last_pushed_at": "2026-12-11T13:20:02.654Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:which-words-matter": {
+      "kind": "intuition",
+      "id": "which-words-matter",
+      "title": "Which words matter?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/which-words-matter",
+      "path": "intuition/which-words-matter-which-words-matter",
+      "first_solved_at": "2026-12-11T16:24:46.856Z",
+      "last_pushed_at": "2026-12-11T16:24:46.856Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-11T17:08:26.564Z",
+      "last_pushed_at": "2026-12-11T17:08:26.564Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
