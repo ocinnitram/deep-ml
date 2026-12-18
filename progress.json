@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:05:38.386Z",
+  "generated_at": "2026-12-24T12:05:40.886Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -521,6 +521,58 @@
       "last_pushed_at": "2026-12-11T17:08:26.564Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1274": {
+      "kind": "problem",
+      "id": "1274",
+      "title": "Tensor Puzzle: Cumulative Sum via Triangular Matmul",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1274",
+      "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
+      "first_solved_at": "2026-12-18T14:59:40.054Z",
+      "last_pushed_at": "2026-12-18T14:59:40.054Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1281": {
+      "kind": "problem",
+      "id": "1281",
+      "title": "Tensor Puzzle: Sequence Mask by Lengths",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1281",
+      "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
+      "first_solved_at": "2026-12-18T15:00:14.917Z",
+      "last_pushed_at": "2026-12-18T15:00:14.917Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1282": {
+      "kind": "problem",
+      "id": "1282",
+      "title": "Tensor Puzzle: Bincount by Scatter-Add",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1282",
+      "path": "problems/1282-tensor-puzzle-bincount-by-scatter-add",
+      "first_solved_at": "2026-12-18T15:00:22.817Z",
+      "last_pushed_at": "2026-12-18T15:00:22.817Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1223": {
+      "kind": "problem",
+      "id": "1223",
+      "title": "Gradient of a Weighted Sum of Squares",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1223",
+      "path": "problems/1223-gradient-of-a-weighted-sum-of-squares",
+      "first_solved_at": "2026-12-18T16:33:54.467Z",
+      "last_pushed_at": "2026-12-18T16:33:54.467Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
